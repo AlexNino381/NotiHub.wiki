@@ -1,7 +1,7 @@
 
 <img width="976" height="880" alt="Casos de Uso" src="https://github.com/user-attachments/assets/112cf0e0-e3c7-42ed-9083-00ea5ea685d1" />
 
-<img width="2596" height="1048" alt="Diagrama Clases" src="https://github.com/user-attachments/assets/2ebc80c4-2a85-49ec-b9ba-9fca1ebf4b1b" />
+<img width="1506" height="1279" alt="clases (2)" src="https://github.com/user-attachments/assets/4d4d1454-98f1-47f5-9ac4-1cc2b3246da7" />
 
 <img width="837" height="561" alt="facade" src="https://github.com/user-attachments/assets/8620c0f8-811d-457b-9c0a-047aa111bb9b" />
 
